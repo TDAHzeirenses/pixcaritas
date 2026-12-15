@@ -21,7 +21,7 @@ Abra [a demonstração local](http://127.0.0.1:4173/widget-meta.html?slug=canal-
 
 ## Arquitetura
 
-O dashboard oficial inclui [Minha carteira](https://pixcaritas.pages.dev/dashboard#carteira) e [Relatórios e estatísticas](https://pixcaritas.pages.dev/dashboard#relatorios), com histórico do canal, filtros e exportação gerencial. O saldo da conta continua sob gestão do provedor conectado.
+O dashboard oficial inclui [Minha carteira](https://pixcaritas.pages.dev/dashboard#carteira) e [Relatórios e estatísticas](https://pixcaritas.pages.dev/dashboard#relatorios), com histórico, filtros, exportação gerencial e desempenho por transmissão. O saldo da conta continua sob gestão do provedor conectado.
 
 O componente público usa HTML, CSS e JavaScript e consulta uma interface HTTP de meta. A demonstração usa Node.js com dados fictícios. A aplicação oficial usa TypeScript, Cloudflare Pages Functions e D1. O núcleo financeiro, as credenciais e os controles administrativos pertencem ao repositório privado. [Modelo Open Core](OPEN_CORE.md)
 
