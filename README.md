@@ -25,7 +25,7 @@ O componente público usa HTML, CSS e JavaScript e consulta uma interface HTTP d
 
 | Provedor | Estado no site oficial |
 | --- | --- |
-| Mercado Pago | Piloto restrito a um canal. A primeira contribuição real ainda aguarda homologação completa. |
+| Mercado Pago | Piloto em produção homologado em um canal em 15/12/2026. O Pix real foi confirmado e gerou alerta no OBS. A liberação dos demais canais é individual. |
 | LivePix | Indisponível em produção. |
 | Woovi | Preparada para futura habilitação. |
 
