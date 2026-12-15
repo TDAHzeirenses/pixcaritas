@@ -1,0 +1,9 @@
+.goal-widget-body { overflow: hidden; color: var(--text); background: transparent; }
+.goal-widget { width: min(100%, 620px); margin: 0 auto; padding: 18px; }
+.goal-widget-status { color: rgba(255,255,255,.7); text-align: center; text-shadow: 0 1px 5px #000; }
+.goal-widget-content { padding: 22px 26px; border: 1px solid rgba(116,223,194,.5); border-radius: 17px; background: linear-gradient(140deg, rgba(7,24,36,.96), rgba(11,42,49,.92)); box-shadow: 0 16px 55px rgba(0,0,0,.4); }
+.goal-widget-content h1 { margin: 12px 0 8px; color: var(--gold-light); font-size: clamp(1.6rem, 5vw, 2.4rem); }
+.goal-widget-content p { color: var(--muted); }
+.goal-widget-content progress { height: 16px; }
+.goal-widget-content [data-goal-remaining] { margin-bottom: 0; color: var(--aqua); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; } }

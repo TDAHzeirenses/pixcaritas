@@ -1,0 +1,12 @@
+:root {
+  color-scheme: dark;
+  --text: #eaf4f1;
+  --muted: #bdcdce;
+  --gold-light: #f9db99;
+  --aqua: #65e0c5;
+  font-family: system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+.hidden { display: none; }
+progress { width: 100%; accent-color: var(--aqua); }

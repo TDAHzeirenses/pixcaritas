@@ -1,0 +1,11 @@
+{
+  "creator": {
+    "display_name": "Canal demonstração",
+    "goal": {
+      "title": "Melhorar o áudio da live",
+      "description": "Uma meta fictícia para experimentar o widget no OBS.",
+      "targetAmountCents": 60000,
+      "raisedAmountCents": 38250
+    }
+  }
+}
