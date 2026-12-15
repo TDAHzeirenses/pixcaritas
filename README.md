@@ -33,4 +33,4 @@ O componente público usa HTML, CSS e JavaScript e consulta uma interface HTTP d
 
 ## Participe
 
-[Como contribuir](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Alterações](CHANGELOG.md) · [Relato privado de segurança](SECURITY.md)
+[Contribuições solidárias](docs/contribuicoes-solidarias.md) · [Como contribuir](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Alterações](CHANGELOG.md) · [Relato privado de segurança](SECURITY.md)

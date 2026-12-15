@@ -10,6 +10,7 @@ assets/js/widget-meta.js
 CHANGELOG.md
 CODE_OF_CONDUCT.md
 CONTRIBUTING.md
+docs/contribuicoes-solidarias.md
 docs/logo.png
 docs/widget-meta-demo.png
 docs/widget-meta.md
