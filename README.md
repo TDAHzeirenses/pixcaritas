@@ -1,0 +1,34 @@
+![PIXCARITAS](docs/logo.png)
+
+# PIXCARITAS
+
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-16806b)](LICENSE)
+[![Testes públicos](https://github.com/TDAHzeirenses/pixcaritas/actions/workflows/test.yml/badge.svg)](https://github.com/TDAHzeirenses/pixcaritas/actions/workflows/test.yml)
+
+O PIXCARITAS oferece páginas de contribuição, metas, widgets para OBS e uma central de sugestões para streamers. Este repositório contém componentes reutilizáveis da plataforma. [Site oficial](https://pixcaritas.pages.dev/) · [Central de sugestões](https://pixcaritas.pages.dev/dashboard#sugestoes)
+
+## Experimente o widget de meta
+
+![Widget de meta usando um canal fictício](docs/widget-meta-demo.png)
+
+Com Node.js 22 ou mais recente, execute na raiz do repositório:
+
+```sh
+npm start
+```
+
+Abra [a demonstração local](http://127.0.0.1:4173/widget-meta.html?slug=canal-demo). Para usar no OBS, adicione essa mesma URL como fonte **Navegador**. O servidor local fornece uma meta fictícia e pode ficar em execução durante a transmissão. Os testes locais rodam com `npm test`. [Guia do widget](docs/widget-meta.md)
+
+## Arquitetura
+
+O componente público usa HTML, CSS e JavaScript e consulta uma interface HTTP de meta. A demonstração usa Node.js com dados fictícios. A aplicação oficial usa TypeScript, Cloudflare Pages Functions e D1. O núcleo financeiro, as credenciais e os controles administrativos pertencem ao repositório privado. [Modelo Open Core](OPEN_CORE.md)
+
+| Provedor | Estado no site oficial |
+| --- | --- |
+| Mercado Pago | Piloto restrito a um canal. A primeira contribuição real ainda aguarda homologação completa. |
+| LivePix | Indisponível em produção. |
+| Woovi | Preparada para futura habilitação. |
+
+## Participe
+
+[Como contribuir](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Alterações](CHANGELOG.md) · [Relato privado de segurança](SECURITY.md)
