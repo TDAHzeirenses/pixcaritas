@@ -7,6 +7,8 @@
 
 O PIXCARITAS oferece páginas de contribuição, metas, widgets para OBS e uma central de sugestões para streamers. Este repositório contém componentes reutilizáveis da plataforma. [Site oficial](https://pixcaritas.pages.dev/) · [Central de sugestões](https://pixcaritas.pages.dev/dashboard#sugestoes)
 
+O RC1 está em homologação. A gravação local dos alertas no OBS Studio para Windows foi validada com dados fictícios. A liberação de novos canais para Pix e a recuperação de senha por e-mail ainda estão em teste. [Últimas novidades](CHANGELOG.md) · [Primeira configuração do criador](docs/FIRST_CUSTOMER_ONBOARDING.md)
+
 ## Experimente o widget de meta
 
 ![Widget de meta usando um canal fictício](docs/widget-meta-demo.png)
@@ -27,7 +29,7 @@ O componente público usa HTML, CSS e JavaScript e consulta uma interface HTTP d
 
 | Provedor | Estado no site oficial |
 | --- | --- |
-| Mercado Pago | Piloto em produção homologado em um canal em 15/12/2026. O Pix real foi confirmado e gerou alerta no OBS. A liberação dos demais canais é individual. |
+| Mercado Pago | Um canal piloto recebeu Pix real com confirmação e alerta no OBS. A aprovação individual de novos canais está em homologação. |
 | LivePix | Indisponível em produção. |
 | Woovi | Preparada para futura habilitação. |
 

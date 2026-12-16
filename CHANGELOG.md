@@ -1,5 +1,12 @@
 # Alterações
 
+## 16/12/2026 · RC1 em homologação
+
+- A gravação no OBS Studio para Windows confirmou a exibição do alerta de teste, a narração e a reprodução de efeitos, incluindo um som personalizado. O teste usou dados fictícios e gravação local.
+- A aprovação individual de novos canais para receber Pix pelo Mercado Pago está em homologação. O canal piloto continua como o único com recebimentos validados em produção.
+- A recuperação de senha por e-mail ganhou uma integração em teste. A entrega real ainda precisa ser comprovada.
+- As preferências de apoio continuam voluntárias e independentes. O repasse automático de 0,5% para o PIXCARITAS e 0,5% para a Missão Belém segue indisponível.
+
 ## 15/12/2026
 
 - O dashboard organiza a navegação em categorias e permite registrar preferências voluntárias de contribuição solidária. A divisão financeira depende de homologação do provedor.
