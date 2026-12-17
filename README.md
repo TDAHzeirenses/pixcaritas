@@ -7,7 +7,7 @@
 
 O PIXCARITAS oferece páginas de contribuição, metas, widgets para OBS e uma central de sugestões para streamers. Este repositório contém componentes reutilizáveis da plataforma. [Site oficial](https://pixcaritas.pages.dev/) · [Central de sugestões](https://pixcaritas.pages.dev/dashboard#sugestoes)
 
-O RC1 está em homologação. A gravação local dos alertas no OBS Studio para Windows foi validada com dados fictícios. A liberação de novos canais para Pix e a recuperação de senha por e-mail ainda estão em teste. [Últimas novidades](CHANGELOG.md) · [Primeira configuração do criador](docs/FIRST_CUSTOMER_ONBOARDING.md)
+O canal piloto recebeu Pix real anteriormente. O Modo Democrático está publicado para esse canal: o limite de mensagem acompanha o valor líquido estimado destinado ao criador. A homologação de novos canais, da narração dinâmica e do OBS nativo após a publicação atual permanece separada. [Últimas novidades](CHANGELOG.md) · [Modo Democrático](docs/modo-democratico.md) · [Primeira configuração do criador](docs/FIRST_CUSTOMER_ONBOARDING.md)
 
 ## Experimente o widget de meta
 

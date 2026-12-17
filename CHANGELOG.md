@@ -1,5 +1,13 @@
 # Alterações
 
+## 17/12/2026 · Modo Democrático no canal piloto
+
+- O checkout público ganhou campo de mensagem ampliado, contador progressivo, barra de progresso e validação de caracteres Unicode. O limite padrão parte de 100 caracteres para R$ 1,00 líquido estimado ao criador, cresce 50 caracteres por real adicional e chega até 2.550.
+- O canal piloto TDAHzeirenses ativou essa preferência. Canais existentes não foram alterados automaticamente; novos canais recebem a recomendação e podem personalizá-la no painel.
+- As amostras de voz continuam disponíveis. A escolha do doador ainda não produz narração dinâmica da mensagem. Nome e mensagem de novas contribuições permanecem privados na live.
+- O favicon oficial foi padronizado nas páginas públicas. O checkout publicado passou em Chromium, Firefox e WebKit nas larguras 320, 390, 768 e 1280 px. O teste em aparelhos reais e um novo Pix real após esta versão não foram executados.
+- O piso é calculado sobre o líquido estimado: um Pix bruto de R$ 1,00 sem cobertura de tarifa pode ficar abaixo do piso. O apoio voluntário à plataforma e à Missão Belém não implica repasse automático disponível.
+
 ## 16/12/2026 · RC1 em homologação
 
 - A gravação no OBS Studio para Windows confirmou a exibição do alerta de teste, a narração e a reprodução de efeitos, incluindo um som personalizado. O teste usou dados fictícios e gravação local.
