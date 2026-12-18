@@ -7,7 +7,7 @@
 
 O PIXCARITAS oferece páginas de contribuição, metas, widgets para OBS e uma central de sugestões para streamers. Este repositório contém componentes reutilizáveis da plataforma. [Site oficial](https://pixcaritas.pages.dev/) · [Central de sugestões](https://pixcaritas.pages.dev/dashboard#sugestoes)
 
-O canal piloto recebeu Pix real anteriormente e tem o Modo Democrático publicado. O limite de mensagem acompanha o valor líquido estimado para o criador. A regra para Pix de R$ 1,00 bruto e a narração de contribuições no OBS estão em homologação. [Últimas novidades](CHANGELOG.md) · [Modo Democrático](docs/modo-democratico.md) · [Primeira configuração do criador](docs/FIRST_CUSTOMER_ONBOARDING.md)
+O canal piloto recebeu Pix real anteriormente e tem o Modo Democrático publicado. O limite de mensagem acompanha o valor líquido estimado para o criador. A regra para Pix de R$ 1,00 bruto está em homologação. Em testes com Dora, Alex e Santa, o widget reproduziu as mensagens automaticamente no Chromium. A narração automática na transmissão ainda aguarda validação no OBS. [Últimas novidades](CHANGELOG.md) · [Modo Democrático](docs/modo-democratico.md) · [Primeira configuração do criador](docs/FIRST_CUSTOMER_ONBOARDING.md)
 
 ## Experimente o widget de meta
 

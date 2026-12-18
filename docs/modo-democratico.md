@@ -8,6 +8,6 @@ Se a tarifa reduzir R$ 1,00 bruto para menos de R$ 1,00 líquido e o apoiador de
 
 Uma revisão em homologação permite pelo menos 100 caracteres para contribuições de exatamente R$ 1,00, quando o provedor aceita o pagamento. A tarifa continua sendo descontada normalmente se o apoiador não escolher cobri-la.
 
-As vozes do checkout são amostras para escolha e audição. A seleção ainda não é enviada como narração dinâmica de uma contribuição. Nome e mensagem de novas contribuições permanecem privados na live. A estimativa de duração é apenas uma referência visual, sem garantia de síntese ou reprodução.
+As vozes do checkout são amostras para escolha e audição. A seleção ainda não é enviada como narração dinâmica de uma contribuição. O apoiador pode autorizar a exibição do nome e da mensagem após aprovação. Sem essa autorização, a contribuição permanece anônima na transmissão e a mensagem fica privada. A estimativa de duração é apenas uma referência visual, sem garantia de síntese ou reprodução.
 
 [Ver o resultado de homologação publicado](https://pixcaritas.pages.dev/transparencia/modo-democratico.html).

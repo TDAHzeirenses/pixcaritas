@@ -4,7 +4,7 @@
 
 - O site oficial tem checkout compacto, navegação institucional padronizada e o link Apoie nas páginas institucionais e no rodapé das páginas de contribuição.
 - O limite de 100 caracteres para Pix de R$ 1,00 bruto sem cobertura da tarifa está em homologação. O checkout publicado ainda usa o piso sobre o valor líquido estimado.
-- Dora, Alex e Santa foram geradas e reproduzidas como amostras em ambiente de teste. A narração de contribuições confirmadas ainda aguarda homologação no OBS nativo.
+- Em homologação, Dora, Alex e Santa narraram três mensagens inéditas após confirmação no sandbox, consentimento e moderação. O widget reproduziu os áudios automaticamente no Chromium. O OBS nativo reproduziu os mesmos áudios como fontes de mídia. A reprodução automática pelo navegador interno do OBS continua em validação.
 
 ## 17/12/2026 · Modo Democrático no canal piloto
 
