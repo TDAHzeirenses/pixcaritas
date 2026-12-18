@@ -1,5 +1,11 @@
 # Alterações
 
+## 18/12/2026 · Produção e homologação
+
+- O site oficial tem checkout compacto, navegação institucional padronizada e o link Apoie nas páginas institucionais e no rodapé das páginas de contribuição.
+- O limite de 100 caracteres para Pix de R$ 1,00 bruto sem cobertura da tarifa está em homologação. O checkout publicado ainda usa o piso sobre o valor líquido estimado.
+- Dora, Alex e Santa foram geradas e reproduzidas como amostras em ambiente de teste. A narração de contribuições confirmadas ainda aguarda homologação no OBS nativo.
+
 ## 17/12/2026 · Modo Democrático no canal piloto
 
 - O checkout público ganhou campo de mensagem ampliado, contador progressivo, barra de progresso e validação de caracteres Unicode. O limite padrão parte de 100 caracteres para R$ 1,00 líquido estimado ao criador, cresce 50 caracteres por real adicional e chega até 2.550.

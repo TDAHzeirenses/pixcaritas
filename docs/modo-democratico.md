@@ -6,6 +6,8 @@ O padrão inicia em 100 caracteres a partir de R$ 1,00 líquido, acrescenta 50 c
 
 Se a tarifa reduzir R$ 1,00 bruto para menos de R$ 1,00 líquido e o apoiador desligar a cobertura, o checkout pede um valor maior. O texto digitado permanece no campo quando o valor muda, e o envio fica bloqueado se o novo limite for ultrapassado.
 
+Uma revisão em homologação permite pelo menos 100 caracteres para contribuições de exatamente R$ 1,00, quando o provedor aceita o pagamento. A tarifa continua sendo descontada normalmente se o apoiador não escolher cobri-la.
+
 As vozes do checkout são amostras para escolha e audição. A seleção ainda não é enviada como narração dinâmica de uma contribuição. Nome e mensagem de novas contribuições permanecem privados na live. A estimativa de duração é apenas uma referência visual, sem garantia de síntese ou reprodução.
 
 [Ver o resultado de homologação publicado](https://pixcaritas.pages.dev/transparencia/modo-democratico.html).
